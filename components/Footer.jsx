@@ -1,6 +1,6 @@
 export default function Footer() {
   return (
-    <footer className="px-6 py-8 border-t">
+    <footer data-scroll-section className="px-6 py-8 border-t">
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center text-gray-600 text-sm">
         <p>© {new Date().getFullYear()} Sammunat. All rights reserved.</p>
 

@@ -1,6 +1,6 @@
 export default function Services() {
   return (
-    <section  className="px-6  py-20 bg-gray-100">
+    <section data-scroll-section className="px-6  py-20 bg-gray-100">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-12">
           <h2 className="text-3xl text-black font-bold">Our Services</h2>

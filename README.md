@@ -1,13 +1,10 @@
 # Sammunat Landing
-
 A modern landing page for the Sammunat project.
 
 ## Overview
-
 This project provides a responsive landing page to showcase the Sammunat platform and its features.
 
 ## Features
-
 - Responsive design
 - Clean and modern UI
 - Fast performance
@@ -16,7 +13,6 @@ This project provides a responsive landing page to showcase the Sammunat platfor
 ## Getting Started
 
 ### Prerequisites
-
 - Node.js 14+ (if applicable)
 - npm or yarn
 
